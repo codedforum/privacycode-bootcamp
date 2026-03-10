@@ -1,0 +1,19 @@
+{
+  "name": "week3-advanced-fhe",
+  "version": "1.0.0",
+  "description": "Week 3 starter - Advanced FHE patterns: optimization, composability, threshold decryption",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "keywords": ["fhevm", "zama", "advanced", "optimization", "threshold"],
+  "author": "PrivacyCode Bootcamp",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "fhevm": "^0.4.0",
+    "fhevmjs": "^0.3.0"
+  }
+}

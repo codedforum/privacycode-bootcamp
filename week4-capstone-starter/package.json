@@ -1,0 +1,20 @@
+{
+  "name": "week4-capstone-starter",
+  "version": "1.0.0",
+  "description": "Week 4 Capstone - Build a production FHE application",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "keywords": ["fhevm", "capstone", "production", "defi"],
+  "author": "PrivacyCode Bootcamp",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0",
+    "fhevm": "^0.4.0",
+    "fhevmjs": "^0.3.0"
+  }
+}
